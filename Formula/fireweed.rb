@@ -2,36 +2,36 @@
 class Fireweed < Formula
   desc "Local CLI for checked spec-driven development"
   homepage "https://github.com/lurkshark/fireweed"
-  version "0.3.0"
+  version "0.3.1"
   license "GPL-3.0-only"
 
   bottle do
-    root_url "https://github.com/lurkshark/fireweed/releases/download/v0.3.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4e02da3456d41f8aae744fac86572f7ac38f68bd22aaa1b8df11491f4df61ecf"
-    sha256 cellar: :any_skip_relocation, sequoia:       "fc104a8828b103e746384a971b553912c58757d7bb46ade81bd4d3d606282499"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "61f65a88c24dd64f0a52447866bf72129540f5fa6f8e038dc832ecccd298270c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "3e1cf31fb0ba956010df883ba53d85f2c1b632b09f25237cbb1d780b6ea96a16"
+    root_url "https://github.com/lurkshark/fireweed/releases/download/v0.3.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c39e3b392d0f5344f2f94b07a9efc3bfbdbff0dd163057e9aa2d39bc168b827c"
+    sha256 cellar: :any_skip_relocation, sequoia:       "2ced51c3c1b9e9e407ff651964d148955ea550197ea892a8551e6cac86dbd9f4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "d68982845e8641c416a537b91743cf16dfacd691692fa5d21dd6ce535dc65993"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "813776d8cb44c3d38c81960710de0b1aaa3c462208d9dff64ca665ece94df520"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.0/fireweed_0.3.0_darwin_arm64.tar.gz"
-      sha256 "6a0a4367eba88df730932359a3764760a3b202744564d8572c93e52a8688a3df"
+      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.1/fireweed_0.3.1_darwin_arm64.tar.gz"
+      sha256 "b79a66418cdd0c68ecdb659315c927984e7e8e4cd9204d9b294c20fa3de2cd96"
     end
     on_intel do
-      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.0/fireweed_0.3.0_darwin_amd64.tar.gz"
-      sha256 "c0a881db47798c21811a666a740928841d6cdbc0b9f8fb0ba12e13e8b1ccabdc"
+      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.1/fireweed_0.3.1_darwin_amd64.tar.gz"
+      sha256 "1febf865689f8ad10108cb62125d6760eab2434ceb0b8c0827f995c7124be957"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.0/fireweed_0.3.0_linux_arm64.tar.gz"
-      sha256 "7688a1bbea7bb6c5aa51d2bd96565e42e55fa3566d53abacd78173a93fd60508"
+      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.1/fireweed_0.3.1_linux_arm64.tar.gz"
+      sha256 "b55f421874707c28a6754d7cfa946148ca27c6b6e3e000095d04533ffe4b1a8a"
     end
     on_intel do
-      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.0/fireweed_0.3.0_linux_amd64.tar.gz"
-      sha256 "b0dbbf98a2f2f3c94914fe10ccecd76c8944569f9080a3c037f6e9c74e1b1e34"
+      url "https://github.com/lurkshark/fireweed/releases/download/v0.3.1/fireweed_0.3.1_linux_amd64.tar.gz"
+      sha256 "f5a1a4a08a1e55f3c9b64409e309e0dbe3b472a9849deaed898c49fbb84bf274"
     end
   end
 
